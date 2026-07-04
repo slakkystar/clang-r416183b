@@ -1,0 +1,7 @@
+lib/libLLVM.so filter=lfs diff=lfs merge=lfs -text
+lib/libclang.so filter=lfs diff=lfs merge=lfs -text
+lib/libclang-cpp.so filter=lfs diff=lfs merge=lfs -text
+lib/liblldb.so filter=lfs diff=lfs merge=lfs -text
+lib/libLTO.so filter=lfs diff=lfs merge=lfs -text
+musl/lib/libclang.so filter=lfs diff=lfs merge=lfs -text
+bin/clang-20 filter=lfs diff=lfs merge=lfs -text
